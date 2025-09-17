@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ResizeIO — Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><a href="index.html">Resize<span>IO</span></a></div>
+    <nav class="top-nav">
+      <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="resize.html">Resize</a></li>
+        <li><a href="crop.html">Crop</a></li>
+        <li><a href="compress.html">Compress</a></li>
+        <li><a href="convert.html">Convert</a></li>
+        <li><a href="meme.html">Meme</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="ad-container left-ad">Ad Space</div>
+  
+  <div class="main-content-container">
+    <main class="main">
+      <section class="hero">
+        <h1>Find a tool fast</h1>
+        <p>Type what you want to do (example: <strong>resize</strong>, <strong>crop</strong>, <strong>compress</strong>, <strong>convert</strong>, <strong>meme</strong>, <strong>pricing</strong>)</p>
+        <div class="search-row">
+          <input id="featureSearch" type="search" placeholder="Example: resize, crop, compress, convert, meme, pricing" />
+          <button id="searchBtn">Search</button>
+        </div>
+        <p class="hint">Press Enter or click Search. If keyword not found you'll get suggestions.</p>
+
+        <section class="upload-section" id="uploadSection">
+          <h2>Upload Your Image</h2>
+          <div class="upload-box" id="uploadBox">
+            <div class="upload-icon">
+              <i class="fas fa-cloud-upload-alt"></i>
+            </div>
+            <p class="upload-text">Drag & Drop your image here or select from your device</p>
+            <div class="upload-options">
+              <div class="upload-option-btn">
+                <i class="fas fa-desktop"></i> Device
+                <input type="file" class="file-input" id="fileInput" accept="image/*">
+              </div>
+              <div class="upload-option-btn" id="googleDriveBtn">
+                <i class="fab fa-google-drive"></i> Google Drive
+              </div>
+              <div class="upload-option-btn" id="dropboxBtn">
+                <i class="fab fa-dropbox"></i> Dropbox
+              </div>
+            </div>
+            <div class="url-upload">
+              <input type="text" class="url-input" placeholder="Paste image URL" id="urlInput">
+              <button class="url-submit" id="urlSubmit">Upload</button>
+            </div>
+            <p class="file-size-note">Max file size: 10MB. Supported formats: JPG, PNG, GIF, WEBP</p>
+          </div>
+          <div class="image-preview" id="imagePreview">
+            <h3>Image Uploaded Successfully</h3>
+            <img src="" class="preview-img" id="previewImg" alt="Image preview">
+            <div class="preview-actions">
+              <button class="action-btn btn-remove" id="removeBtn">Remove Image</button>
+              <button class="action-btn btn-replace" id="replaceBtn">Replace Image</button>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+  </div>
+  
+  <section class="why-choose-section">
+    <h2>Why Choose ResizeIO?</h2>
+    <div class="why-choose-content">
+      <div class="why-choose-item">
+        <i class="fas fa-check-circle"></i>
+        <h3>High-Quality Results</h3>
+        <p>Preserve image quality with our advanced algorithms.</p>
+      </div>
+      <div class="why-choose-item">
+        <i class="fas fa-clock"></i>
+        <h3>Fast Processing</h3>
+        <p>Quick edits without compromising performance.</p>
+      </div>
+      <div class="why-choose-item">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Secure &amp; Private</h3>
+        <p>Your images are safe with our encryption.</p>
+      </div>
+      <div class="why-choose-item">
+        <i class="fas fa-cloud"></i>
+        <h3>Cloud Integration</h3>
+        <p>Easily upload from Google Drive and Dropbox.</p>
+      </div>
+      <div class="why-choose-item">
+        <i class="fas fa-mouse-pointer"></i>
+        <h3>Easy To Use</h3>
+        <p>Upload &amp; resize in just a few clicks with our intuitive interface.</p>
+      </div>
+      <div class="why-choose-item">
+        <i class="fas fa-globe"></i>
+        <h3>Works Anywhere</h3>
+        <p>100% browser-based solution that works on all devices with no installation.</p>
+      </div>
+    </div>
+  </section>
+  
+  <div class="ad-container right-ad">Ad Space</div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h3>Resize</h3>
+          <ul class="footer-links">
+            <li><a href="resize.html#image-resizer" data-feature="image-resizer">Image Resizer</a></li>
+            <li><a href="resize.html#bulk-image-resizer" data-feature="bulk-image-resizer">Bulk Image Resizer</a></li>
+            <li><a href="resize.html#resize-png" data-feature="resize-png">Resize PNG</a></li>
+            <li><a href="resize.html#resize-jpg" data-feature="resize-jpg">Resize JPG</a></li>
+            <li><a href="resize.html#resize-webp" data-feature="resize-webp">Resize WebP</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Crop</h3>
+          <ul class="footer-links">
+            <li><a href="crop.html#crop-image" data-feature="crop-image">Crop Image</a></li>
+            <li><a href="crop.html#crop-png" data-feature="crop-png">Crop PNG</a></li>
+            <li><a href="crop.html#crop-jpg" data-feature="crop-jpg">Crop JPG</a></li>
+            <li><a href="crop.html#crop-webp" data-feature="crop-webp">Crop WebP</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Compress</h3>
+          <ul class="footer-links">
+            <li><a href="compress.html#image-compressor" data-feature="image-compressor">Image Compressor</a></li>
+            <li><a href="compress.html#compress-png" data-feature="compress-png">PNG Compressor</a></li>
+            <li><a href="compress.html#compress-jpg" data-feature="compress-jpg">JPG Compressor</a></li>
+            <li><a href="compress.html#compress-webp" data-feature="compress-webp">WebP Compressor</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>Convert & More</h3>
+          <ul class="footer-links">
+            <li><a href="convert.html#image-converter" data-feature="image-converter">Image Converter</a></li>
+            <li><a href="convert.html#svg-converter" data-feature="svg-converter">SVG Converter</a></li>
+            <li><a href="convert.html#png-converter" data-feature="png-converter">PNG Converter</a></li>
+            <li><a href="convert.html#jpg-converter" data-feature="jpg-converter">JPG Converter</a></li>
+            <li><a href="convert.html#gif-converter" data-feature="gif-converter">GIF Converter</a></li>
+            <li><a href="convert.html#webp-converter" data-feature="webp-converter">WEBP Converter</a></li>
+            <li><a href="convert.html#bmp-converter" data-feature="bmp-converter">BMP Converter</a></li>
+            <li><a href="meme.html#meme-generator" data-feature="meme-generator">Meme Generator</a></li>
+            <li><a href="meme.html##color-picker.html" data-feature="color-picker">Color Picker</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h3>ResizeIO</h3>
+          <ul class="footer-links">
+            <li><a href="about-us.html" data-feature="about-us">About Us</a></li>
+            <li><a href="pricing.html" data-feature="pricing">Pricing</a></li>
+            <li><a href="blog.html" data-feature="blog">Blog</a></li>
+            <li><a href="contact.html" data-feature="contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 ResizeIO. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
